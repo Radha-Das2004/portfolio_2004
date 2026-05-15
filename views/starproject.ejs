@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Project | <%= data.starProject.name %></title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-page">
+
+    <div class="tech-container real-style">
+        <a href="/po/<%= data.profile.username %>" class="back-link real-btn">
+            <i class="fa-solid fa-arrow-left"></i> Back
+        </a>
+
+        <div class="tech-profile-section">
+            <i class="fa-solid fa-rocket project-main-icon glow-rocket"></i><img src="<%= data.profile.image %>" alt="Profile" class="profile-pic">
+            <h1 class="tech-title real-title">Star Project</h1>
+        </div>
+
+        <div class="project-card-hero real-card">
+            <div class="project-showcase">
+                <!-- Text Area -->
+                <div class="project-info-side">
+                    <h2><%= data.starProject.name %></h2>
+                    <p class="project-tagline-real">Professional Software for Coaching Management</p>
+                    <p class="project-main-desc"><%= data.starProject.description %></p>
+                    
+                    <div class="feature-stack">
+                        <div class="feat-item-real"><i class="fa-solid fa-check-double"></i> <%= data.starProject.title1 %></div>
+                        <div class="feat-item-real"><i class="fa-solid fa-check-double"></i> <%= data.starProject.title2 %></div>
+                        <div class="feat-item-real"><i class="fa-solid fa-check-double"></i> <%= data.starProject.title3 %></div>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-badge live-badge">Status: <%= data.starProject.status %></span>
+                        <a href="<%= data.starProject.liveLink %>" class="real-view-btn"><%= data.starProject.status %> Link</a>
+                    </div>
+                </div>
+                
+                <!-- Image Area -->
+                <div class="project-image-side">
+                    <!-- Is path par apni project image upload karna -->
+                    <img src="<%= data.starProject.image %>" alt="ClassPilot" class="project-main-image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>

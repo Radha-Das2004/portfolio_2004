@@ -1,0 +1,914 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a; /* Dark Theme */
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    /* Background Image setup */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 255, 204, 0.1)), url('/image/background.jpeg');
+    background-size: cover;      /* Puri screen cover karega */
+    background-position: center; /* Image center mein rahegi */
+    background-attachment: fixed; /* Scroll karne par background move nahi hoga */
+    background-repeat: no-repeat;
+}
+
+.container {
+    display: grid;
+    /* Humne 2 columns banaye hain */
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Common Box Style */
+.box {
+    background: rgba(22, 22, 22, 0.8); /* 80% opacity */
+    backdrop-filter: blur(10px);      /* Peeche ka background blur hoga */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.box:hover {
+    border-color: #00ffcc;
+    transform: scale(1.02);
+}
+
+/* Specific Layout as per your Drawing */
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Image ko gol karne ke liye */
+    object-fit: cover; /* Image stretch nahi hogi */
+    border: 4px solid #15eec2; /* Green border jaisa maine photo mein dikhaya tha */
+    margin-bottom: 15px;
+    box-shadow: -1px -1px 9px 20px rgba(10, 206, 167, 0.2); /* Thoda glow effect */
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px; /* Icons aur photo ke beech ki jagah */
+    position: relative;
+}
+
+.icon-left, .icon-right {
+    font-size: 5rem;
+    color: #2affd4d1; /* Aapka theme color */
+    opacity: 0.6;
+    filter: drop-shadow(0 0 10px #2affd4d1); /* Neon glow effect */
+    animation: float 3s ease-in-out infinite; /* Halke halke upar niche honge */
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+} 
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2;
+    text-align: center;
+}
+
+.profile h1 {
+    font-size: 2.5rem;
+    color: #00ffcc;
+}
+
+.tech {
+    grid-column: span 1;
+     text-align: center;
+}
+
+.view-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background: transparent;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 15px #00ffcc;
+    transform: scale(1.05);
+}
+
+
+
+.tech-main-icon {
+    font-size: 3rem;
+    color: #00ffcc;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 10px #00ffcc);
+}
+
+.project {
+    grid-column: span 1;
+    text-align: center;
+}
+
+.project-icon {
+    font-size: 3rem;
+    color: #2affd4d1;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 10px #2affd4d1);
+    
+}
+
+.view-btn, .project-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: 0.3s;
+    background: rgba(22, 22, 22, 0.8);
+}
+
+.view-btn:hover, .project-btn:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+    transform: translateY(-2px);
+}
+
+.view-btn1 {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 10px 25px;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+    background: rgba(0, 255, 204, 0.05);
+}
+
+.view-btn1:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+    transform: translateY(-2px);
+}
+
+.youtube-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(0, 255, 204, 0.3); /* Cyan border */
+}
+
+.yt-main-icon {
+    color: #00ffcc !important; /* Pehle wala Cyan color */
+    font-size: 3rem;
+    filter: drop-shadow(0 0 10px rgba(0, 255, 204, 0.5)); /* Glow effect */
+}
+
+.content {
+    grid-column: span 1;
+    text-align: center;
+}
+
+.youtube-icon {
+    font-size: 3.5rem;
+    color: #2affd4d1; /* YouTube ka asli Red color */
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 10px #2affd4d1);
+}
+
+.achievement {
+    grid-column: span 1;
+    text-align: center;
+}
+
+.achievement-icon {
+    font-size: 3rem;
+    color: #2affd4d1; /* Gold color for Trophy */
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 10px #2affd4d1);
+}
+
+.achievement ul {
+    text-align: left; /* List items hamesha left align rakhein taaki padhne mein asani ho */
+    list-style: none;
+    padding: 0;
+}
+
+.achievement li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.connect {
+    text-align: center;
+    grid-column: span 2; /* Bottom mein full width lega */
+}
+
+.connect-icon {
+    font-size: 3rem;
+    color: #2affd4d1;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 10px #2affd4d1);
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.social-btn {
+    text-decoration: none;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-btn:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr; /* Mobile par sab ek ke niche ek */
+    }
+    .profile, .connect {
+        grid-column: span 1;
+    }
+}
+
+/* =========================================
+   TECH PAGE STYLING (For tech.ejs)
+   ========================================= */
+   /* Tech Page Specific Styling */
+.tech-page {
+  margin: 0;
+    padding: 50px 20px;
+    min-height: 100vh;
+    /* Image path sahi rakhna */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 255, 204, 0.1)), 
+                url('/image/background.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Isse parallax effect aayega */
+}
+
+.tech-profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.tech-profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    padding: 5px;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.5);
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.tech-profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+
+.tech-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.tech-title {
+    font-size: 3rem;
+    color: #00ffcc;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    filter: drop-shadow(0 0 10px #00ffcc);
+}
+
+.back-link {
+    display: inline-block;
+    color: #00ffcc;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    
+    /* Button Shape and Border */
+    padding: 10px 25px;
+    border: 1px solid #00ffcc;
+    border-radius: 50px; /* Pills shape ke liye */
+    background: rgba(0, 255, 204, 0.05); /* Halka sa glass effect background */
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.back-link:hover {
+    /* Hover karne par button poora bhar jayega */
+    background: #00ffcc;
+    color: #000; /* Text dark ho jayega contrast ke liye */
+    transform: translateY(-3px); /* Left ki jagah upar uthega jo button par zyada suit karta hai */
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.4);
+    text-shadow: none; /* Dark text par shadow ki zarurat nahi */
+}
+
+/* Grid Layout - 2 Columns (Drawing jaisa) */
+.tech-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tech-card-item {
+   background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 255, 204, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.tech-card-item:hover {
+    border-color: #00ffcc;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+    transform: translateY(-8px);
+    background: rgba(0, 255, 204, 0.05);
+}
+
+.img-wrapper {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.tech-card-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.tech-card-item h4 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #fff;
+    opacity: 0.9;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .tech-grid-layout {
+        grid-template-columns: 1fr; /* Mobile par 1 column */
+    }
+    .tech-title {
+        font-size: 2rem;
+    }
+}
+
+/* =========================================
+   STAR PROJECT PAGE STYLING
+   ========================================= */
+
+.project-card-hero {
+    background: rgba(22, 22, 22, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 255, 204, 0.3);
+    border-radius: 30px;
+    padding: 50px;
+    margin-top: 30px;
+    text-align: left;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background mein halke glow ke liye */
+.project-card-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 255, 204, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.project-card-hero h2 {
+    font-size: 2.5rem;
+    color: #00ffcc;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.project-features-list {
+    margin: 30px 0;
+    list-style: none;
+    padding: 0;
+}
+
+.project-features-list li {
+    color: #eee;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1rem;
+}
+
+.project-features-list li i {
+    color: #00ffcc;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .project-card-hero {
+        padding: 30px 20px;
+    }
+    .project-card-hero h2 {
+        font-size: 1.8rem;
+    }
+}
+/* Real Project Styling - Design Heavy */
+.real-style {
+    max-width: 1200px;
+}
+
+.real-card {
+    background: rgba(22, 22, 22, 0.4);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(0, 255, 204, 0.2);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), inset 0 0 15px rgba(0, 255, 204, 0.1);
+    border-radius: 40px;
+    padding: 0; /* Remove padding for showcase layout */
+    overflow: hidden;
+}
+
+.project-showcase {
+    display: flex;
+    flex-wrap: wrap; /* for mobile */
+}
+
+.project-info-side {
+    flex: 1;
+    padding: 60px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-image-side {
+    flex: 1.2;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.2);
+    border-left: 1px solid rgba(0, 255, 204, 0.2);
+}
+
+.project-main-image {
+    width: 100%;
+    border-radius: 20px;
+    border: 3px solid rgba(0, 255, 204, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.project-main-image:hover {
+    transform: scale(1.03);
+    border-color: rgba(0, 255, 204, 0.8);
+}
+
+.feature-stack {
+    margin: 30px 0;
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.feat-item-real {
+    color: #fff;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feat-item-real i {
+    color: #00ffcc;
+    font-size: 1rem;
+    filter: drop-shadow(0 0 5px #00ffcc);
+}
+
+.project-tagline-real {
+    color: #00ffcc;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.project-main-desc {
+    color: #ccc;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Updated Real Button styling */
+.real-btn {
+    padding: 10px 25px;
+    font-size: 1rem;
+}
+
+.real-view-btn {
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    background: rgba(0, 255, 204, 0.1);
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.real-view-btn:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.5);
+    transform: translateY(-3px);
+}
+
+.glow-rocket {
+    font-size: 4rem;
+    filter: drop-shadow(0 0 20px #00ffcc);
+}
+
+/* Status Badge styling */
+.status-badge {
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.live-badge {
+    background-color: rgba(0, 255, 204, 0.1);
+    color: #00ffcc;
+    border: 1px solid rgba(0, 255, 204, 0.3);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+    .project-showcase {
+        flex-direction: column-reverse;
+    }
+    .project-image-side {
+        border-left: none;
+        border-bottom: 1px solid rgba(0, 255, 204, 0.2);
+        flex: auto;
+    }
+}
+
+.project-card-hero {
+    background: rgba(22, 22, 22, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 255, 204, 0.3);
+    border-radius: 30px;
+    padding: 40px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+.project-tagline {
+    color: #00ffcc;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.project-main-desc {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.feat-item {
+    color: #fff;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feat-item i {
+    color: #00ffcc;
+}
+
+.project-main-icon {
+    font-size: 3.5rem;
+    color: #00ffcc;
+    filter: drop-shadow(0 0 15px #00ffcc);
+    margin-bottom: 10px;
+}
+
+/* Creator Studio Theme */
+.creator-studio-theme {
+    background: radial-gradient(circle at top right, #1a1a1a, #0d0d0d);
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+.creator-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.glass-back-btn {
+    text-decoration: none;
+    color: #ccc;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-stats-section {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.main-yt-logo i {
+    font-size: 5rem;
+    color: #ff0000;
+    filter: drop-shadow(0 0 20px rgba(255, 0, 0, 0.4));
+}
+
+.creator-name {
+    font-size: 2.5rem;
+    margin: 20px 0 10px;
+}
+
+.milestone-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff0000, #b30000);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+}
+
+.channels-list {
+    display: grid;
+    gap: 20px;
+}
+
+.creator-glass-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 25px;
+    padding: 30px;
+    transition: 0.4s ease;
+}
+
+.creator-glass-card.highlight {
+    border-color: rgba(255, 0, 0, 0.3);
+    background: rgba(255, 0, 0, 0.02);
+}
+
+.creator-glass-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.07);
+    border-color: #ff0000;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    color: #ff0000;
+}
+
+.sub-pill {
+    display: inline-block;
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: #00ffcc;
+}
+
+/* =========================================
+   ACHIEVEMENTS SECTION STYLING
+   ========================================= */
+
+.achievements-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    gap: 15px;
+}
+
+/* Main Trophy Icon */
+.achievement-main-icon {
+    color: #00ffcc;
+    font-size: 3rem;
+    filter: drop-shadow(0 0 10px rgba(0, 255, 204, 0.5));
+    margin-bottom: 5px;
+}
+
+/* Achievement List Container */
+.achievement-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+/* Individual Achievement Item */
+.achieve-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    border-radius: 15px;
+    border-left: 3px solid #00ffcc; /* Cyan highlight */
+    transition: 0.3s ease;
+}
+
+.achieve-item:hover {
+    background: rgba(0, 255, 204, 0.05);
+    transform: translateX(5px);
+}
+
+.achieve-item i {
+    color: #00ffcc;
+    font-size: 1rem;
+    margin-top: 3px;
+}
+
+.achieve-item p {
+    font-size: 0.85rem;
+    color: #eee;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* View Milestones Button */
+.achievements-box .view-btn {
+    margin-top: 10px;
+    width: fit-content;
+    align-self: center;
+}
+
+/* Milestone Gallery Grid */
+.milestone-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+.milestone-card {
+    background: rgba(22, 22, 22, 0.4);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.milestone-card.premium-border {
+    border-color: rgba(0, 255, 204, 0.3);
+}
+
+.milestone-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ffcc;
+    box-shadow: 0 0 25px rgba(0, 255, 204, 0.2);
+}
+
+/* Image Container */
+.milestone-img-container {
+    width: 100%;
+    /* height: 150px; */
+    overflow: hidden;
+    background: #111;
+    border-bottom: 1px solid rgba(0, 255, 204, 0.2);
+}
+
+.milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+    opacity: 0.8;
+}
+
+.milestone-card:hover .milestone-photo {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* Details Styling */
+.milestone-details {
+    padding: 25px;
+}
+
+.milestone-details h3 {
+    color: #fff;
+    margin-bottom: 8px;
+    font-size: 1.4rem;
+}
+
+.location-tag {
+    color: #00ffcc;
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.milestone-details p {
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}

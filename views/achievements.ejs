@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | <%= data.starProject.name %></title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-page">
+    <div class="tech-container">
+        <a href="/po/<%= data.profile.username %>" class="back-link real-btn">
+            <i class="fa-solid fa-arrow-left"></i> Back
+        </a>
+
+        <div class="tech-profile-section">
+            <img src="<%= data.profile.image %>" alt="Profile" class="profile-pic">
+            <i class="fa-solid fa-award glow-rocket" style="color: #00ffcc; font-size: 4rem;"></i>
+            <h1 class="tech-title real-title">Milestones & Awards</h1>
+        </div>
+
+        <div class="milestone-gallery">
+            <!-- Achievement Card 1 -->
+            <div class="milestone-card premium-border" >
+                <div class="milestone-img-container">
+                    <!-- Yahan apni image add karo -->
+                    <img src="<%= data.achievements[0].image1 %>" alt="3D HackFest" class="milestone-photo">
+                </div>
+                <div class="milestone-details">
+                    <h3><%= data.achievements[0].title1 %></h3>
+                    <span class="location-tag"><%= data.achievements[0].location1 %></span>
+                    <p><%= data.achievements[0].description1 %></p>
+                </div>
+            </div>
+
+            <!-- Achievement Card 2 -->
+            <div class="milestone-card">
+                <div class="milestone-img-container">
+                    <!-- Yahan apni image add karo -->
+                    <img src="<%= data.achievements[1].image2 %>" alt="Clean India Mission" class="milestone-photo">
+                </div>
+                <div class="milestone-details">
+                    <h3><%= data.achievements[1].title2 %></h3>
+                    <span class="location-tag"><%= data.achievements[1].location2 %></span>
+                    <p><%= data.achievements[1].description2 %></p>
+                </div>
+            </div>
+
+            <!-- Achievement Card 3 -->
+            <div class="milestone-card">
+                <div class="milestone-img-container">
+                    <!-- Yahan apni image add karo -->
+                    <img src="<%= data.achievements[2].image3 %>" alt="Clean India Mission" class="milestone-photo">
+                </div>
+                <div class="milestone-details">
+                    <h3><%= data.achievements[2].title3 %></h3>
+                    <span class="location-tag"><%= data.achievements[2].location3 %></span>
+                    <p><%= data.achievements[2].description3 %></p>
+                </div>
+            </div>
+
+            <!-- Achievement Card 4 -->
+            <div class="milestone-card">
+                <div class="milestone-img-container">
+                    <!-- Yahan apni image add karo -->
+                    <img src="<%= data.achievements[3].image4 %>" alt="Clean India Mission" class="milestone-photo">
+                </div>
+                <div class="milestone-details">
+                    <h3><%= data.achievements[3].title4 %></h3>
+                    <span class="location-tag"><%= data.achievements[3].location4 %></span>
+                    <p><%= data.achievements[3].description4 %></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+    <div class="box profile">
+                <div class="profile-header">
+                    <i class="fa-solid fa-code icon-left"></i>
+                    
+                    <img src="<%= data.profile.image %>" alt="Profile" class="profile-pic">
+                    
+                    <i class="fa-solid fa-microchip icon-right"></i>
+                </div>
+
+        <!-- <img src="<%= data.profile.image %>" alt="Profile Picture" class="profile-pic"> -->
+        <h1><%= data.profile.name %></h1>
+        <h3><%= data.profile.role %></h3>
+        <p><%= data.profile.bio %></p>
+    </div>
+
+    <div class="box tech">
+             <i class="fa-solid fa-code tech-main-icon"></i>
+             <h3>Tech Stack</h3>
+             <p>
+                <%= data.techStack.map(skill => skill.name).join(', ') %>
+            </p>
+             <a href="/po/<%= data.profile.username %>/tech" class="view-btn">
+                  View Full Stack
+             </a>
+    </div>
+
+    <div class="box project">
+        <i class="fa-solid fa-rocket project-icon"></i>
+        <h3>Star Project: <%= data.starProject.name %></h3>
+        <!-- <p><%= data.starProject.description %></p> -->
+        <p><strong><%= data.starProject.name %></strong>: <%= data.starProject.description %></p>
+        <a href="/po/<%= data.profile.username %>/starproject" class="project-btn">
+            View Project
+        </a>
+        </div>
+
+    <div class="box content">
+       
+            <i class="fa-brands fa-youtube yt-main-icon"></i>
+            <h3><%= data.contentCreation.platform %></h3>
+            <p><%= data.contentCreation.stats %></p>
+            <p><%= data.contentCreation.channels.channel1.name %> || <%= data.contentCreation.channels.channel2.name %></p>
+            <a href="/po/<%= data.profile.username %>/youtube" class="view-btn">View Channels</a>
+       
+    </div>
+
+    <div class="box achievement">
+        <i class="fa-solid fa-trophy achievement-icon"></i>
+        <h3>Achievements</h3>
+        <ol>
+             <li><%= data.achievements[0].title1 %></li>
+             <li><%= data.achievements[1].title2 %>...</li>
+        </ol>
+        <a href="/po/<%= data.profile.username %>/achievements" class="view-btn">
+            View Milestones
+        </a>
+    </div>
+
+    <div class="box connect">
+        <i class="fa-solid fa-paper-plane connect-icon"></i>
+        <h3>Connect With Me</h3>
+        <h4>Contact : <%= data.contact %> || E-mail : <%= data.email %></h4>
+        <div class="links">
+            <% data.socials.forEach(social => { %>
+                <a href="<%= social.link %>" class="social-btn" >
+                    <%= social.platform %>
+                </a>
+            <% }) %>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

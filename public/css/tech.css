@@ -1,0 +1,33 @@
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Paper drawing jaisa 2x2 grid */
+    gap: 30px;
+    padding: 20px;
+}
+
+.tech-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #00ffcc;
+    border-radius: 20px;
+    padding: 40px; /* Bada dikhane ke liye */
+    text-align: center;
+    transition: 0.4s;
+}
+
+.tech-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.4);
+    background: rgba(0, 255, 204, 0.1);
+}
+
+.tech-img {
+    width: 80px; /* Real image/logo ka size */
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.tech-card h4 {
+    color: #fff;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}

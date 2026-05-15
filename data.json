@@ -1,0 +1,267 @@
+{
+  "Yash" :{
+    "profile": {
+    "username": "Yash",
+    "name": "Yash Prakash Mitkari",
+    "role": "BCA Student & Full-Stack Developer",
+    "image": "/image/Yash/yash-profile.jpg",
+    "bio": "Building scalable web apps and creating engaging digital content."
+  },
+  "techStack": [
+      { "name": "Node.js", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+      { "name": "Express", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+      { "name": "MongoDB", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
+      { "name": "Python", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+      { "name": "CSS Grid", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+      { "name": "GitHub", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
+    ],
+  "starProject": {
+    "name": "ClassPilot",
+    "description": "An automated coaching management system for student records and attendance.",
+    "title1": "Attendance Tracking",
+    "title2":"Student Record Management",
+    "title3": "Automated Reports",
+    "status":"Live ",
+    "image":"/image/Yash/starp.jpeg"
+  },
+  "contentCreation": {
+    "platform": "YouTube",
+    "stats": "20k+ Subscribers",
+    "Milestone":"20,000+ Subscribers Milestone",
+    "channels": {
+      "channel1": {
+        "name": "Countries Empire",
+        "description": "Exploring global cultures, travel vlogs, and international cuisine.",
+        "image": "/image/Yash/countries-empire.jpeg",
+        "icon": "fa-solid fa-map-location-dot"
+      },
+      "channel2": {
+        "name": "JK Gaming",
+        "description": "Gameplay walkthroughs, reviews, and gaming news.",
+        "image": "/image/Yash/jk-gaming.jpeg",
+        "icon": "fa-solid fa-headset"
+      },
+      "channel3": {
+        "name": "Countryball",
+        "description": "Creative animations and storytelling through countryball comics.",
+        "image": "/image/Yash/countryball.jpeg",
+        "icon": "fa-solid fa-palette"
+      }
+    }
+  },
+  "achievements": [
+          {
+                "title1": "3D HackFest Participant",
+                "location1": "Govt. Polytechnic Jalgaon",
+                "description1": "Documenting 3D innovations and participating in tech-driven hackathons to build future-ready solutions.",
+                "image1": "/image/Yash/achivement1.jpeg"
+            },
+            {
+                "title2": "Clean India Mission Lead",
+                "location2": "Fieldwork - Jalgaon",
+                "description2": "Led fieldwork operations at key locations like BJ Market and PVR for the Clean India Mission project.",
+                "image2": "/image/Yash/achivment2.jpeg"
+            },
+            {
+                "title3": "3D HackFest Participant",
+                "location3": "Govt. Polytechnic Jalgaon",
+                "description3": "Documenting 3D innovations and participating in tech-driven hackathons to build future-ready solutions.",
+                "image3": "/image/Yash/achivement3.jpeg"
+            },
+            {
+                "title4": "Clean India Mission Lead",
+                "location4": "Fieldwork - Jalgaon",
+                "description4": "Led fieldwork operations at key locations like BJ Market and PVR for the Clean India Mission project.",
+                "image4": "/image/Yash/achivement4.jpeg"
+            }
+  ],
+  "socials": [
+     
+    { "platform": "GitHub", "link": "https://github.com/Radha-Das2004" },
+    { "platform": "LinkedIn", "link": "#" },
+    { "platform": "Gmail", "link": "mailto:yash@example.com" },
+      { "platform": "YouTube", "link": "https://www.youtube.com/@countriesempire" }
+    
+  ],
+  "contact": "+91 2854156789",
+  "email": "yashMitkari@gmail.com"
+
+  
+  
+},
+
+ 
+  "Sandesh": {
+    "profile": {
+      "username": "Sandesh",
+      "name": "Sandesh Ramparvesh Tiwari",
+      "role": "BCA Student & Cybersecurity Enthusiast",
+      "image": "/image/Sandesh/sandesh_pro.png",
+      "bio": "Exploring ethical hacking, cloud security, and building secure networks."
+    },
+    "techStack": [
+      { "name": "Java", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+      { "name": "Linux", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" },
+      { "name": "Docker", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+      { "name": "MySQL", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
+      { "name": "Tailwind CSS", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" },
+      { "name": "Firebase", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" }
+    ],
+    "starProject": {
+      "name": "NetGuard",
+      "description": "Real-time network monitoring tool to detect unauthorized access points.",
+      "title1": "Traffic Analysis",
+      "title2": "Threat Detection",
+      "title3": "Vulnerability Scanning",
+      "status": "live",
+      "image": "/image/Sandesh/star_up.jpeg"
+    },
+    "contentCreation": {
+      "platform": "YouTube",
+      "stats": "15k+ Subs",
+      "Milestone": "15,000+ Subscribers Milestone",
+      "channels": {
+        "channel1": {
+          "name": "Cyber Pulse",
+          "description": "Tutorials on ethical hacking and online privacy.",
+          "image": "/image/Sandesh/cyber-pulse.jpeg",
+          "icon": "fa-solid fa-user-shield"
+        },
+        "channel2": {
+          "name": "Patil Tech",
+          "description": "Gadget unboxing and software reviews.",
+          "image": "/image/Sandesh/patil-tech.jpeg",
+          "icon": "fa-solid fa-microchip"
+        },
+        "channel3": {
+          "name": "Code Journey",
+          "description": "Weekly coding challenges and Java logic.",
+          "image": "/image/Sandesh/code-journey.jpeg",
+          "icon": "fa-solid fa-code"
+        }
+      }
+    },
+    "achievements": [
+      {
+        "title1": "Hackathon Winner",
+        "location1": "S.S.B.T College",
+        "description1": "1st rank for building an encrypted messaging app.",
+        "image1": "/image/Sandesh/achivment1.jpeg"
+      },
+      {
+        "title2": "NSS Lead",
+        "location2": "University Level",
+        "description2": "Organized blood donation and digital drives.",
+        "image2": "/image/Sandesh/achivment2.jpeg"
+      },
+      {
+        "title3": "RedHat Certified",
+        "location3": "Global Cert",
+        "description3": "Cleared RHCSA for system administration.",
+        "image3": "/image/Sandesh/achivment3.jpeg"
+      },
+      {
+        "title4": "SIH Finalist",
+        "location4": "National Level",
+        "description4": "Represented college in the SIH Grand Finale.",
+        "image4": "/image/Sandesh/achivment4.jpeg"
+      }
+    ],
+    "socials": [
+      { "platform": "GitHub", "link": "https://github.com/SandeshPatil-Dev" },
+      { "platform": "LinkedIn", "link": "#" },
+      { "platform": "Gmail", "link": "mailto:sandeshpatil@example.com" },
+      { "platform": "YouTube", "link": "https://www.youtube.com/@cyberpulse" }
+    ],
+    "contact": "+91 9988776655",
+    "email": "sandeshTiwari.work@gmail.com"
+  },
+  
+  "Krishna": {
+    "profile": {
+      "username": "Krishna",
+      "name": "Krishna Rathod",
+      "role": "BCA Student & AI Automation Developer",
+      "image": "/image/Krishna/krishna-pro.png",
+      "bio": "Specializing in machine learning models and workflow automation."
+    },
+    "techStack": [
+      { "name": "Python", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+      { "name": "TensorFlow", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
+      { "name": "Pandas", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" },
+      { "name": "FastAPI", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
+      { "name": "MongoDB", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
+      { "name": "GitHub", "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
+    ],
+    "starProject": {
+      "name": "AutoBot AI",
+      "description": "AI-driven bot for automating repetitive office tasks and data entry.",
+      "title1": "Neural Networks",
+      "title2": "Task Scheduling",
+      "title3": "Data Extraction",
+      "status": "Live",
+      "image": "/image/Krishna/starup.jpeg"
+    },
+    "contentCreation": {
+      "platform": "YouTube",
+      "stats": "18k+ Subs",
+      "Milestone": "18,000+ Subscribers Milestone",
+      "channels": {
+        "channel1": {
+          "name": "AI with Krishna",
+          "description": "Simplified tutorials on Artificial Intelligence and Python.",
+          "image": "/image/Krishna/ai-krishna.jpeg",
+          "icon": "fa-solid fa-robot"
+        },
+        "channel2": {
+          "name": "Krishna Edits",
+          "description": "Cinematic storytelling and high-quality video editing tips.",
+          "image": "/image/Krishna/krishna-edits.jpeg",
+          "icon": "fa-solid fa-clapperboard"
+        },
+        "channel3": {
+          "name": "Data Talks",
+          "description": "Insights into big data trends and career guidance.",
+          "image": "/image/Krishna/data-talks.jpeg",
+          "icon": "fa-solid fa-code"
+        }
+      }
+    },
+    "achievements": [
+      {
+        "title1": "AI Hackathon Winner",
+        "location1": "Government Polytechnic",
+        "description1": "1st rank for an AI-based traffic control system.",
+        "image1": "/image/Krishna/achi1.jpeg"
+      },
+      {
+        "title2": "Best Research Paper",
+        "location2": "Tech Symposium",
+        "description2": "Presented a paper on Ethical AI and Automation.",
+        "image2": "/image/Krishna/achi2.jpeg"
+      },
+      {
+        "title3": "Python Expert Award",
+        "location3": "Coding Ninjas",
+        "description3": "Recognized for solving 500+ complex logic problems.",
+        "image3": "/image/Krishna/achi3.jpeg"
+      },
+      {
+        "title4": "College Fest Lead",
+        "location4": "Jalgaon Event",
+        "description4": "Managed technical events for over 1000+ students.",
+        "image4": "/image/Krishna/achi4.jpeg"
+      }
+    ],
+    "socials": [
+      { "platform": "GitHub", "link": "https://github.com/KrishnaRathod-AI" },
+      { "platform": "LinkedIn", "link": "#" },
+      { "platform": "Gmail", "link": "mailto:krishna.rathod@example.com" },
+      { "platform": "YouTube", "link": "https://www.youtube.com/@aiwithkrishna" }
+    ],
+    "contact": "+91 9000011111",
+    "email": "krishna.ai@gmail.com"
+  }
+
+
+}

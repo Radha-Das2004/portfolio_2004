@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Stack | <%= data.profile.username %></title>
+    <link rel="stylesheet" href="/css/home.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="tech-page">
+
+    <div class="tech-container">
+        <a href="/po/<%= data.profile.username %>" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+        </a>
+
+        <div class="tech-profile-section">
+            <div class="tech-profile-img">
+                <img src="<%= data.profile.image %>" alt="Yash">
+            </div>
+       </div>
+
+        <h1 class="tech-title">Tech Stack</h1>
+
+        <div class="tech-grid-layout">
+            <% data.techStack.forEach(skill => { %>
+                <div class="tech-card-item">
+                    <div class="img-wrapper">
+                        <img src="<%= skill.image %>" alt="<%= skill.name %>">
+                    </div>
+                    <h4><%= skill.name %></h4>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+
+</body>
+</html>
